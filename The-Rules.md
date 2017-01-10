@@ -1,0 +1,1 @@
+This page will provide the list of Dojo rules.
